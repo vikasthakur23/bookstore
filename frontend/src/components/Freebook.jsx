@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import axios from "axios";
+import api from "../api";
 import Slider from "react-slick";
 
 import "slick-carousel/slick/slick.css";
@@ -13,9 +13,7 @@ function Freebook() {
   useEffect(() => {
     const getBook = async () => {
       try {
-        const response = await axios.get(
-          "http://localhost:3001/book/"
-        );
+        const response = await api.get("/book/");
 
         setBook(response.data);
       } catch (error) {

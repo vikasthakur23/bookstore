@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import axios from "axios";
+import api from "../api";
 import Navbar from "./Navbar";
 import toast from "react-hot-toast";
 import { useNavigate } from "react-router-dom";
@@ -11,9 +11,7 @@ function AdminPanel() {
   useEffect(() => {
     const fetchUsers = async () => {
       try {
-        const response = await axios.get(
-          "http://localhost:3001/user/users"
-        );
+        const response = await api.get("/user/users");
 
         setUsers(response.data);
       } catch (error) {
@@ -27,9 +25,7 @@ function AdminPanel() {
 
   const handleDelete = async (userId) => {
     try {
-      await axios.delete(
-        `http://localhost:3001/user/delete/${userId}`
-      );
+      await api.delete(`/user/delete/${userId}`);
 
       setUsers(
         users.filter(

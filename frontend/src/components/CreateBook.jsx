@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import axios from "axios";
+import api from "../api";
 import Navbar from "./Navbar";
 import toast from "react-hot-toast";
 
@@ -34,10 +34,7 @@ function CreateBook() {
     e.preventDefault();
 
     try {
-      await axios.post(
-        "http://localhost:3001/book/create",
-        formData
-      );
+      await api.post("/book/create", formData);
 
       setMessage("Book created successfully!");
 

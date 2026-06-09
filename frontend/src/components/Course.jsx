@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import Cards from "./Cards";
 import { Link, Navigate } from "react-router-dom";
-import axios from "axios";
+import api from "../api";
 import { useAuth } from "../context/AuthProvider";
 
 function Course() {
@@ -29,9 +29,7 @@ function Course() {
   useEffect(() => {
     const getBook = async () => {
       try {
-        const response = await axios.get(
-          "http://localhost:3001/book/"
-        );
+        const response = await api.get("/book/");
 
         setBook(response.data);
       } catch (error) {

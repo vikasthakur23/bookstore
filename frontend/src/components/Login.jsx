@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useForm } from "react-hook-form";
-import axios from "axios";
+import api from "../api";
 import toast from "react-hot-toast";
 import { useAuth } from "../context/AuthProvider";
 
@@ -26,8 +26,8 @@ function Login() {
     };
 
     try {
-      const res = await axios.post(
-        "http://localhost:3001/user/login",
+      const res = await api.post(
+        "/user/login",
         userInfo
       );
 

@@ -29,7 +29,7 @@ export const signup = async (req, res) => {
       token: createdUser.generateToken(),
     });
   } catch (error) {
-    console.log("Error:" + error.message);
+    console.error("Signup error:", error);
     res.status(500).json({ message: "Internal server error" });
   }
 };

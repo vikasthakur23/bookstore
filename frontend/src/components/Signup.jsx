@@ -1,7 +1,7 @@
 import React from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useForm } from "react-hook-form";
-import axios from "axios";
+import api from "../api";
 import toast from "react-hot-toast";
 
 function Signup() {
@@ -22,8 +22,8 @@ function Signup() {
     };
 
     try {
-      const res = await axios.post(
-        "http://localhost:3001/user/signup",
+      const res = await api.post(
+        "/user/signup",
         userInfo
       );
 
