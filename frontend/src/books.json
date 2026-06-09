@@ -1,0 +1,109 @@
+[
+  
+  {
+    "id": 1,
+    "name": "Atomic Habits",
+    "price": 999,
+    "category": "paid",
+    "image": "https://picsum.photos/200/300?random=1",
+    "title": "Build Good Habits",
+    "free": false,
+    "bookUrl": "https://www.africau.edu/images/default/sample.pdf"
+  },
+  {
+    "id": 2,
+    "name": "Rich Dad Poor Dad",
+    "price": 399,
+    "category": "paid",
+    "image": "https://picsum.photos/200/300?random=2",
+    "title": "Financial Freedom",
+    "free": false
+  },
+  {
+    "id": 3,
+    "name": "The Alchemist",
+    "price": 2000,
+    "category": "paid",
+    "image": "https://picsum.photos/200/300?random=3",
+    "title": "Follow Your Dreams",
+    "free": false,
+    "bookUrl": "https://www.africau.edu/images/default/sample.pdf"
+  },
+  {
+    "id": 4,
+    "name": "Think and Grow Rich",
+    "price": 450,
+    "category": "paid",
+    "image": "https://picsum.photos/200/300?random=4",
+    "title": "Success Mindset",
+    "free": false
+  },
+  {
+    "id": 5,
+    "name": "Deep Work",
+    "price": 250,
+    "category": "paid",
+    "image": "https://picsum.photos/200/300?random=5",
+    "title": "Focus Better",
+    "free": false,
+    "bookUrl": "https://www.africau.edu/images/default/sample.pdf"
+  },
+  {
+    "id": 6,
+    "name": "paid",
+    "price": 350,
+    "category": "Lifestyle",
+    "image": "https://picsum.photos/200/300?random=6",
+    "title": "Japanese Secret",
+    "free": false
+  },
+  {
+    "id": 7,
+    "name": "The Psychology of Money",
+    "price": 100,
+    "category": "paid",
+    "image": "https://picsum.photos/200/300?random=7",
+    "title": "Money Behavior",
+    "free": false,
+    "bookUrl": "https://www.africau.edu/images/default/sample.pdf"
+  },
+  {
+    "id": 8,
+    "name": "Harry Potter",
+    "price": 699,
+    "category": "paid",
+    "image": "https://picsum.photos/200/300?random=8",
+    "title": "Wizard Adventure",
+    "free": false
+  },
+  {
+    "id": 9,
+    "name": "Clean Code",
+    "price": 500,
+    "category": "paid",
+    "image": "https://picsum.photos/200/300?random=20",
+    "title": "Code Like Pro",
+    "free": false,
+    "bookUrl": "https://www.africau.edu/images/default/sample.pdf"
+  },
+  {
+  "id": 10,
+  "name": "Training Institute",
+  "price": 0,
+  "category": "Free",
+  "image": "https://picsum.photos/200/300?random=21",
+  "title": "Teacher Training & Educational Resources",
+  "free": true,
+  "bookUrl": "/books/10.pdf"
+},
+{
+  "id": 11,
+  "name": "Eloquent JavaScript",
+  "price": 0,
+  "category": "free",
+  "image": "https://picsum.photos/200/300?random=22",
+  "title": "Modern Introduction to JavaScript",
+  "free": true,
+  "bookUrl": "/books/11.pdf"
+}
+]

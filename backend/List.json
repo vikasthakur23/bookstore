@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Atomic Habits",
+    "price": 0,
+    "category": "Free",
+    "image": "https://via.placeholder.com/300x400?text=Atomic+Habits",
+    "title": "Build Good Habits"
+  },
+  {
+    "name": "Think and Grow Rich",
+    "price": 0,
+    "category": "Free",
+    "image": "https://via.placeholder.com/300x400?text=Think+and+Grow+Rich",
+    "title": "Success Principles"
+  },
+  {
+    "name": "Ikigai",
+    "price": 0,
+    "category": "Free",
+    "image": "https://via.placeholder.com/300x400?text=Ikigai",
+    "title": "Japanese Secret to Long Life"
+  },
+  {
+    "name": "The 5 AM Club",
+    "price": 0,
+    "category": "Free",
+    "image": "https://via.placeholder.com/300x400?text=5AM+Club",
+    "title": "Morning Routine Mastery"
+  },
+  {
+    "name": "The Psychology of Money",
+    "price": 0,
+    "category": "Free",
+    "image": "https://via.placeholder.com/300x400?text=Psychology+of+Money",
+    "title": "Wealth and Behavior"
+  },
+  {
+    "name": "Do Epic Shit",
+    "price": 0,
+    "category": "Free",
+    "image": "https://via.placeholder.com/300x400?text=Do+Epic+Shit",
+    "title": "Motivation Guide"
+  },
+  {
+    "name": "The Subtle Art of Not Giving a F*ck",
+    "price": 0,
+    "category": "Free",
+    "image": "https://via.placeholder.com/300x400?text=Subtle+Art",
+    "title": "Life Advice"
+  },
+  {
+    "name": "Deep Work",
+    "price": 0,
+    "category": "Free",
+    "image": "https://via.placeholder.com/300x400?text=Deep+Work",
+    "title": "Focus and Productivity"
+  },
+  {
+    "name": "The Power of Discipline",
+    "price": 0,
+    "category": "Free",
+    "image": "https://via.placeholder.com/300x400?text=Power+of+Discipline",
+    "title": "Self Control Mastery"
+  },
+  {
+    "name": "Rich Dad Poor Dad",
+    "price": 299,
+    "category": "Paid",
+    "image": "https://via.placeholder.com/300x400?text=Rich+Dad+Poor+Dad",
+    "title": "Financial Education"
+  },
+  {
+    "name": "The Alchemist",
+    "price": 199,
+    "category": "Paid",
+    "image": "https://via.placeholder.com/300x400?text=The+Alchemist",
+    "title": "Follow Your Dreams"
+  },
+  {
+    "name": "Zero to One",
+    "price": 249,
+    "category": "Paid",
+    "image": "https://via.placeholder.com/300x400?text=Zero+to+One",
+    "title": "Startup Success"
+  },
+  {
+    "name": "Can't Hurt Me",
+    "price": 399,
+    "category": "Paid",
+    "image": "https://via.placeholder.com/300x400?text=Cant+Hurt+Me",
+    "title": "Master Your Mind"
+  },
+  {
+    "name": "The Power of Now",
+    "price": 250,
+    "category": "Paid",
+    "image": "https://via.placeholder.com/300x400?text=Power+of+Now",
+    "title": "Spiritual Enlightenment"
+  },
+  {
+    "name": "The Monk Who Sold His Ferrari",
+    "price": 220,
+    "category": "Paid",
+    "image": "https://via.placeholder.com/300x400?text=Monk+Who+Sold+Ferrari",
+    "title": "Life Transformation"
+  }
+]

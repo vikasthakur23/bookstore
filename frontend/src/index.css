@@ -1,0 +1,130 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* GLOBAL SETTINGS */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+/* CUSTOM SCROLLBAR */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    #8b5cf6,
+    #ec4899
+  );
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(
+    180deg,
+    #7c3aed,
+    #db2777
+  );
+}
+
+/* TEXT SELECTION */
+::selection {
+  background: #8b5cf6;
+  color: white;
+}
+
+/* IMAGE IMPROVEMENTS */
+img {
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* SMOOTH TRANSITIONS */
+a,
+button,
+input,
+textarea {
+  transition: all 0.3s ease;
+}
+
+/* GRADIENT TEXT */
+.gradient-text {
+  background: linear-gradient(
+    90deg,
+    #8b5cf6,
+    #a855f7,
+    #ec4899
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* GLASS EFFECT */
+.glass-card {
+  backdrop-filter: blur(14px);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* COMMON CARD HOVER */
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-8px);
+}
+
+/* REACT SLICK */
+.slick-slider {
+  overflow: hidden;
+}
+
+.slick-track {
+  display: flex !important;
+}
+
+.slick-slide {
+  height: inherit !important;
+}
+
+.slick-slide > div {
+  height: 100%;
+}
+
+.slick-dots li button:before {
+  font-size: 12px;
+}
+
+.slick-dots li.slick-active button:before {
+  color: #8b5cf6 !important;
+}
+
+.slick-prev:before,
+.slick-next:before {
+  color: #8b5cf6 !important;
+  font-size: 28px !important;
+}
+
+/* BETTER FOCUS STATES */
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+}
+
+/* BUTTON PRESS EFFECT */
+.btn:active {
+  transform: scale(0.97);
+}
